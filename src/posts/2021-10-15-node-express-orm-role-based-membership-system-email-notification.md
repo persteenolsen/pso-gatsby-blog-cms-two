@@ -1,6 +1,6 @@
 ---
 title: Node Express REST API Membership system + Email notification - JWT
-date: 2026-03-16
+date: 2026-11-28
 published: true
 categories:
   - Node.js
