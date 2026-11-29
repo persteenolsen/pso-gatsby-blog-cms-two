@@ -1,6 +1,6 @@
 ---
 title: .NET Core 2.2 REST API with Basic Authentication - Azure and GH Pages 
-date: 2026-06-03
+date: 2026-11-29
 published: true
 categories:
   - .NET Core
