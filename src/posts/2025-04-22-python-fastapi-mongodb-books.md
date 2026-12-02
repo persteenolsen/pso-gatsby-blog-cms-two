@@ -1,6 +1,6 @@
 ---
 title: Python FastAPI with MongoDB Atlas hosted at Vercel Cloud serving CRUD handling Books
-date: 2026-11-18 17:00
+date: 2026-12-02 10:00
 published: true
 categories:
   - Python
