@@ -1,6 +1,6 @@
 ---
 title: Python and Django Starter Website using PostgreSQL hosted at Render serving a Blog
-date: 2026-12-05 11:00
+date: 2026-12-05 12:00
 published: true
 categories:
   - Python

@@ -1,6 +1,6 @@
 ---
 title: Python and Django REST API using PostgreSQL hosted at Vercel Cloud serving Code Snippets
-date: 2026-12-05 12:00
+date: 2026-12-05 11:00
 published: true
 categories:
   - Python
