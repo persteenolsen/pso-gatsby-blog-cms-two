@@ -1,6 +1,6 @@
 ---
 title: Python and Django Starter Website using MariaDB hosted at Vercel Cloud serving a Blog
-date: 2026-11-23
+date: 2026-12-05 14:00
 published: true
 categories:
   - Python
