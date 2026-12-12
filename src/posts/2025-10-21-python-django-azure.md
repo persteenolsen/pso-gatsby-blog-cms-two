@@ -1,6 +1,6 @@
 ---
 title: Python and Django Website using PostgreSQL hosted at Azure App Service serving a Blog
-date: 2026-12-02 12:00
+date: 2026-12-12 12:00
 published: true
 categories:
   - Python
