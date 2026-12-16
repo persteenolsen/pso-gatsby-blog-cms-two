@@ -1,6 +1,6 @@
 ---
 title: Python FastAPI doing JWT Auth using MariaDB hosted at Render 
-date: 2026-07-05
+date: 2026-12-16
 published: true
 categories:
   - Python
